@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Event Hub</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Student Event Hub home">
+      <span class="brand-mark">SE</span>
+      <span>Student Event Hub</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="add-event.html">Add Event</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay">
+        <p class="eyebrow">Campus life, organized</p>
+        <h1>Student Event Hub</h1>
+        <p class="hero-copy">Find workshops, club meetings, sport activities, and social events in one simple website built for university students.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="events.html">Browse Events</a>
+          <a class="button secondary" href="add-event.html">Post an Event</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-band">
+      <div class="section-inner intro-grid">
+        <div>
+          <p class="eyebrow dark">Project aim</p>
+          <h2>A clear place for students to discover opportunities</h2>
+        </div>
+        <p>Student Event Hub is designed for students who want to quickly see what is happening on campus. The site also supports student clubs and organizers by giving them a simple form to publish new events.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">Featured</p>
+            <h2>Upcoming events</h2>
+          </div>
+          <a class="text-link" href="events.html">View all events</a>
+        </div>
+        <div class="card-grid" id="featured-events" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section muted">
+      <div class="section-inner feature-grid">
+        <article class="feature-panel">
+          <h3>Search and filter</h3>
+          <p>Students can find events by title, category, or location without scanning every card manually.</p>
+        </article>
+        <article class="feature-panel">
+          <h3>Register interest</h3>
+          <p>The dashboard saves selected events in the browser, giving each user a personal list of activities.</p>
+        </article>
+        <article class="feature-panel">
+          <h3>Add new events</h3>
+          <p>Organizers can submit an event through a form, and the event becomes available for students on the Events page.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Student Event Hub project</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

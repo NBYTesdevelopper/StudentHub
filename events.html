@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | Student Event Hub</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="events">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Student Event Hub home">
+      <span class="brand-mark">SE</span>
+      <span>Student Event Hub</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="add-event.html">Add Event</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title compact-title">
+      <div class="section-inner">
+        <p class="eyebrow dark">Discover</p>
+        <h1>Events</h1>
+        <p>Search by keyword or filter events by category. Each card opens a detail page with full information and registration.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner">
+        <div class="toolbar">
+          <label class="search-field">
+            <span>Search events</span>
+            <input id="event-search" type="search" placeholder="Search title, location, or organizer">
+          </label>
+          <label class="select-field">
+            <span>Category</span>
+            <select id="category-filter">
+              <option value="all">All categories</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="result-line" id="result-line" aria-live="polite"></div>
+        <div class="card-grid" id="events-list" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Student Event Hub project</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

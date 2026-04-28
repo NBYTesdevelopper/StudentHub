@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Student Event Hub</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="dashboard">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Student Event Hub home">
+      <span class="brand-mark">SE</span>
+      <span>Student Event Hub</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="add-event.html">Add Event</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title compact-title">
+      <div class="section-inner">
+        <p class="eyebrow dark">Personal area</p>
+        <h1>Dashboard</h1>
+        <p>Manage your profile name and review the events you registered for.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner dashboard-layout">
+        <aside class="profile-panel">
+          <h2>Student profile</h2>
+          <form id="profile-form" class="stacked-form">
+            <label>
+              <span>Name</span>
+              <input id="student-name" type="text" placeholder="Enter your name">
+            </label>
+            <button class="button primary full" type="submit">Save Name</button>
+          </form>
+          <p class="small-note" id="profile-note">Add your name to personalize the dashboard.</p>
+        </aside>
+
+        <div>
+          <div class="section-heading dashboard-heading">
+            <div>
+              <p class="eyebrow dark">Saved list</p>
+              <h2>My registered events</h2>
+            </div>
+            <button class="button danger" type="button" id="clear-registrations">Clear List</button>
+          </div>
+          <div class="card-grid two-column" id="registered-events" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Student Event Hub project</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

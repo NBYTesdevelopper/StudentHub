@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Event | Student Event Hub</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="add-event">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Student Event Hub home">
+      <span class="brand-mark">SE</span>
+      <span>Student Event Hub</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">Menu</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="add-event.html">Add Event</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title compact-title">
+      <div class="section-inner">
+        <p class="eyebrow dark">Organizer tool</p>
+        <h1>Add an event</h1>
+        <p>Create a new campus activity with a title, date, location, organizer, and short description.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner form-layout">
+        <form id="add-event-form" class="event-form" novalidate>
+          <div class="form-grid">
+            <label>
+              <span>Event title</span>
+              <input name="title" type="text" placeholder="Example: AI Study Night" required>
+            </label>
+            <label>
+              <span>Category</span>
+              <select name="category" required>
+                <option value="">Choose category</option>
+                <option>Academic</option>
+                <option>Career</option>
+                <option>Club</option>
+                <option>Sports</option>
+                <option>Social</option>
+                <option>Technology</option>
+              </select>
+            </label>
+            <label>
+              <span>Date</span>
+              <input name="date" type="date" required>
+            </label>
+            <label>
+              <span>Time</span>
+              <input name="time" type="time" required>
+            </label>
+            <label>
+              <span>Location</span>
+              <input name="location" type="text" placeholder="Main Library Hall" required>
+            </label>
+            <label>
+              <span>Organizer</span>
+              <input name="organizer" type="text" placeholder="Computer Club" required>
+            </label>
+            <label>
+              <span>Capacity</span>
+              <input name="capacity" type="number" min="5" max="500" value="60" required>
+            </label>
+            <label>
+              <span>Image URL</span>
+              <input name="image" type="url" placeholder="Optional image link">
+            </label>
+          </div>
+          <label>
+            <span>Description</span>
+            <textarea name="description" rows="5" placeholder="Explain what students will do at this event." required></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="button primary" type="submit">Save Event</button>
+            <button class="button secondary light" type="reset">Reset</button>
+          </div>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+        </form>
+
+        <aside class="explain-panel">
+          <h2>Organizer checklist</h2>
+          <p>Use a clear event title, choose the correct category, and write a description that helps students understand what they will gain by attending.</p>
+          <p>Include the exact room or campus location so students can find the event without confusion.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Student Event Hub project</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
